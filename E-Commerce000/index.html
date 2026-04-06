@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>dropdown menu</title>
+
+<style>
+
+body{
+background: #333;
+}
+
+.dropdownmenu ul, .dropdownmenu li{
+	margin: 0;
+        padding:0;
+}
+
+.dropdownmenu ul{
+background: gray;
+list-style:none;
+width: 100%;
+}
+	
+ .dropdownmenu li{
+float: left;
+position: relative;
+width: auto;
+}
+
+.dropdownmenu a{
+background: #30a6e6;
+color:white;
+display:block;
+font-weight:bold;
+font-size: 13px;
+font-family:'Poppins', sans-serif;
+padding: 15px 55px;
+text-decoration: none;
+transition: all 0.25s ease;
+}
+
+.dropdownmenu li:hover a{
+background: #34495e;
+}
+
+#submenu{
+left: 0;
+opacity: 0;
+position: absolute;
+top: 35px;
+visibility: hidden;
+z-index: 1;
+}
+
+li:hover ul#submenu{
+opacity:1;
+top: 80px;
+visibility: visible;
+}
+
+#submenu li {
+float: none;
+width: 100%;
+}
+
+#submenu a:hover{
+background: #df4b05;
+}
+
+#submenu a{
+background-color: #344953;
+
+
+</style>
+</head>
+<body>
+<nav class="dropdownmenu">
+<ul>
+<li><a href="">Home</a></li>
+<li><a href="">About me</a></li>
+<li><a href="">Gallery</a>
+<ul id="submenu">
+<li><a href="">SVG Canvas</a></li>
+<li><a href="">CSS JS Canvas</a></li>
+<li><a href="">Wordpress</a></li>
+</ul>
+</li>
+<li><a href="">News</a></li>
+<li><a href="">Contact us</a></li>
+</ul>
+</nav>
+</body>
+</html>
